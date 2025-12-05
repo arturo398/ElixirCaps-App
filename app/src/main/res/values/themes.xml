@@ -1,0 +1,10 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <!-- Tema principal sin soporte para modo oscuro -->
+    <style name="Theme.ElixirCaps.NoActionBar" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/negro</item>
+        <item name="colorOnPrimary">@color/crema</item>
+        <item name="android:statusBarColor">@color/negro</item>
+        <item name="android:navigationBarColor">@color/negro</item>
+    </style>
+</resources>

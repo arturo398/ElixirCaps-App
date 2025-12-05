@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="tvTotal" type="id" />
+    <item name="btnFinalizar" type="id" />
+    <item name="listViewCarrito" type="id" />
+    <item name="tituloCarrito" type="id" />
+    <item name="layoutCarrito" type="id" />
+</resources>
